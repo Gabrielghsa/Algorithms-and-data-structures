@@ -57,6 +57,7 @@ namespace Lista_Linear
 
         public bool RemoverInicio()
         {
+             
             if (Pos != 0)
             {
                 int x = Vetor[0];

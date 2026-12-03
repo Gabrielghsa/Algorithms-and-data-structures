@@ -23,7 +23,7 @@ namespace Lista_Linear
             MinhaLista.InserirPosicao(2, 2);
 
             MinhaLista.MostrarLista();
-
+            
             MinhaLista.RemoverInicio();
 
             MinhaLista.MostrarLista();

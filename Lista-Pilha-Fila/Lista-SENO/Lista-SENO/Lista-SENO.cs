@@ -20,7 +20,7 @@ namespace Lista_SENO
             {
                 private Elemento Inicio;
                 private Elemento Fim;
-                private Elemento Aux;
+                private Elemento? Aux;
                 private Elemento Anterior;
                 public int Tamanho;
                 public Lista()

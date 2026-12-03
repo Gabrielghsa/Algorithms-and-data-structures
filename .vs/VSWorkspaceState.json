@@ -1,7 +1,11 @@
 {
   "ExpandedNodes": [
     "",
-    "\\Lista-Pilha-Fila"
+    "\\Lista-Pilha-Fila\\Lista-DEO",
+    "\\Lista-Pilha-Fila\\Lista-DEO\\Lista-DEO",
+    "\\Listas\\BuscaEstoque",
+    "\\Listas\\Listas Dinamicas",
+    "\\Listas\\Listas Dinamicas\\ListaSENO"
   ],
   "SelectedNode": "\\Lista-Pilha-Fila",
   "PreviewInSolutionExplorer": false
